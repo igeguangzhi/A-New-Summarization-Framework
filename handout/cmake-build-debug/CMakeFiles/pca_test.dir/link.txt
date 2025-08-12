@@ -1,0 +1,3 @@
+"C:\Program Files\JetBrains\CLion 2021.2.2\bin\cmake\win\bin\cmake.exe" -E rm -f CMakeFiles\pca_test.dir/objects.a
+D:\MINGW-64\MINGW-64\mingw64\bin\ar.exe cr CMakeFiles\pca_test.dir/objects.a @CMakeFiles\pca_test.dir\objects1.rsp
+D:\MINGW-64\MINGW-64\mingw64\bin\g++.exe  -g -O2  -std=c++11 -g  -static -Wl,--whole-archive CMakeFiles\pca_test.dir/objects.a -Wl,--no-whole-archive -o pca_test.exe -Wl,--out-implib,libpca_test.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\pca_test.dir\linklibs.rsp
